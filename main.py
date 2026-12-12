@@ -468,4 +468,4 @@ def run_js_script(path, owner, folder, fn, msg_obj, attempt=1):
             except Exception as e:
                 bot.reply_to(msg_obj, f"{PEM['no']} Error: {e}", parse_mode='HTML'); return
             finally:
-        
+          
